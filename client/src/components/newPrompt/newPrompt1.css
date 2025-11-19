@@ -1,0 +1,36 @@
+.newPrompt button {
+    position: absolute;
+    top: 56%; /* Position at the vertical center */
+    right: 27%;
+    transform: translateY(-50%); /* Center vertically */
+    cursor: pointer;
+    border: 0;
+    background-color: transparent; /* Use transparent instead of none */
+    scale: 150%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+}
+
+.newPrompt ion-icon {
+    scale: 200%;
+}
+
+.newPrompt label {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    scale: 125%;
+    position: absolute;
+    right: 305px;
+    bottom: 25px;
+  }
+

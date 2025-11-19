@@ -1,0 +1,28 @@
+.homepage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.wtext {
+    font-family: 'depixel';
+    position: relative;
+    top: 190px;
+    left: 400px;
+    color: white;
+    font-size:x-large;
+}
+
+.start {
+    border-radius: 10px;
+    font-family: 'depixel';
+    padding: 15px;
+    margin-top: 15px;
+    background-color: white;
+    scale: 120%;
+    text-decoration: none;
+    color: black;
+    margin-left: 175px;
+}
+
+

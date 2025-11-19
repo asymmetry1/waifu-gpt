@@ -1,0 +1,66 @@
+.newPrompt {
+    padding: 18px;
+    position: absolute;
+    bottom: 12px;
+    left: 25px;
+    right: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.textarea {
+    background-color: rgba(221, 221, 221, 0.795);
+    width: 650px;
+    color: black;
+    resize: none;
+    box-shadow: none;
+    border: none;
+    border-radius: 25px;
+    padding: 12px;
+    padding-right: 50px;
+}
+
+.newPrompt button {
+    background-color: transparent;
+    position: relative;
+    right: 5%;
+    bottom: 11px;
+    cursor: pointer;
+    scale: 150%;
+    border-radius: 50%;
+    border: 0;
+}
+
+.newPrompt button ion-icon {
+    scale: 200%;
+}
+
+.newPrompt label ion-icon {
+    scale: 150%;
+}
+
+.newPrompt label {
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    cursor: pointer;
+    position: relative;
+    border-radius: 50%;
+    right: 45px;
+    top: 40px;
+    scale: 150%;
+    padding: 1px;
+    display: flex;
+    margin: 10px;
+}
+
+.newPrompt label, .newPrompt button {
+    width: 20px; 
+    height: 20px;
+}
+
+input {
+    width: 20px; 
+    height: 20px;
+}

@@ -1,0 +1,20 @@
+.Topnav {
+  background-color: #FFE3E3;
+  height: 68px;
+  display: flex;
+}
+
+.profile-icon {
+  position: absolute;
+  display: flex;
+  justify-content: right;
+  right: 0;
+  scale: 160%;
+  cursor: pointer;
+  margin-top: 20px;
+  margin-right: 25px;
+}
+
+.outlet-container {
+  margin-top: 70px;
+}

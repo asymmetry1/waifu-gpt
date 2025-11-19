@@ -1,0 +1,42 @@
+.textbox {
+    padding: 18px;
+    position: absolute;
+    bottom: 12px;
+    left: 0;
+    right: 25px;
+    display: flex;
+    justify-content: center;
+}
+
+.textarea {
+    background-color: rgba(221, 221, 221, 0.795);
+    width: 50%;
+    color: black;
+    resize: none;
+    box-shadow: none;
+    border: none;
+    border-radius: 25px;
+    padding: 12px;
+    padding-right: 50px;
+}
+
+.textbox button {
+    position: absolute;
+    top: 56%; /* Position at the vertical center */
+    right: 27%;
+    transform: translateY(-50%); /* Center vertically */
+    cursor: pointer;
+    border: 0;
+    background-color: transparent; /* Use transparent instead of none */
+    scale: 150%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+}
+
+.upload ion-icon {
+    scale: 200%;
+}

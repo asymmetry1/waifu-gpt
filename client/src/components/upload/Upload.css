@@ -1,0 +1,39 @@
+/* Upload.css */
+.upload-container {
+    display: inline-block; /* Aligns with NewPrompt’s layout */
+  }
+  
+  /* Hide the default file input */
+  .upload-input {
+    display: none;
+  }
+  
+  /* Custom button style */
+  .upload-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+    background-color: #ff6f61; /* Coral, waifu vibe */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .upload-button:hover {
+    background-color: #ff8a80; /* Lighter coral on hover */
+  }
+  
+  .upload-button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+  }
+  
+  /* Optional: Icon styling if you add one */
+  .upload-icon {
+    margin-right: 6px;
+    font-size: 18px;
+  }
